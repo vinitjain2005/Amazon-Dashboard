@@ -53,8 +53,6 @@ The project focuses on extracting meaningful **business insights** from Amazon s
 
 ---
 
----
-
 ## 📊 Dataset Description
 
 The datasets used in this project include information related to:
